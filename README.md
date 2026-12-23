@@ -1,6 +1,7 @@
 # Customer Churn Prediction
  
 🇮🇹 [Versione italiana](README.it.md)
+🚀 **Try the app:** [churn-cristina.streamlit.app](https://churn-cristina.streamlit.app/)
  
 A Machine Learning model that identifies customers of a telecom company who are at risk of leaving, so the company can reach out to them **before** they do.
  
@@ -109,6 +110,8 @@ And a recommendation for the company: **don't take loyal customers for granted**
 | `05_modelli` | the race between the 3 models |
 | `06_scelta` | class balancing, GridSearch, threshold choice |
 | `07_esame` | final test, error analysis, predictions on new customers |
+
+4. To run the app locally: python3 -m streamlit run app.py
  
 The notebooks are written in Italian.
  
